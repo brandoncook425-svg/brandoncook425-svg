@@ -1,5 +1,3 @@
-## Hi there 👋
-
 ### Brandon Cook
 **Mathematics, Economics & Finance**
 
